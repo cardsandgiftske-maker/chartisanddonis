@@ -1,0 +1,6 @@
+{
+  "name": "Chartis & Donis | Custom Wedding Stationery & Event Details",
+  "description": "Client-facing sample gallery and catalogue for Chartis & Donis, a Nairobi-based luxury wedding stationery and event design studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
