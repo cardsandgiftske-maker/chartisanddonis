@@ -24,6 +24,7 @@ import { AdminDashboard } from './components/admin/AdminDashboard';
 import { SignatureCollection } from './components/SignatureCollection';
 import { StorefrontHome } from './components/StorefrontHome';
 import { WeddingMinisiteShowroom } from './components/WeddingMinisiteShowroom';
+import { WeddingMinisiteCampaignPage } from './components/WeddingMinisiteCampaignPage';
 
 export default function App() {
   // Reactive storage states
@@ -117,6 +118,8 @@ export default function App() {
     );
   }
 
+  const isMinisiteCampaignPath = window.location.pathname.replace(/\/+$/, '') === '/wedding-minisites';
+
   // If in Admin view and user is authorized, show full Admin Dashboard
   if (activeView === 'admin') {
     if (!isAdmin) {
@@ -165,6 +168,7 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-[#FAF8F5] text-[#141414] flex flex-col selection:bg-[#E8DFC9] selection:text-[#141414]">
+      {!isMinisiteCampaignPath && (
       {/* Editorial Navigation Header */}
       <Header
         activeView={activeView}
@@ -176,9 +180,13 @@ export default function App() {
         onOpenAdmin={handleOpenAdmin}
         isAdmin={isAdmin}
       />
+      )}
 
       {/* Main Content Area */}
       <main className="flex-1">
+        {isMinisiteCampaignPath ? (
+          <WeddingMinisiteCampaignPage onRequestQuote={() => handleOpenQuoteModal('Wedding Minisite')} />
+        ) : <>
         {/* HOMEPAGE VIEW */}
         {activeView === 'home' && (
           <>
@@ -262,8 +270,10 @@ export default function App() {
             />
           </div>
         )}
+        </>}
       </main>
 
+      {!isMinisiteCampaignPath && (
       {/* Luxury Footer */}
       <Footer
         categories={categories}
@@ -274,6 +284,7 @@ export default function App() {
         onOpenAdmin={handleOpenAdmin}
         isAdmin={isAdmin}
       />
+      )}
 
       {/* Floating WhatsApp Action Button */}
       <FloatingWhatsApp settings={settings} />
