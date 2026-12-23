@@ -12,6 +12,7 @@ import {
 } from 'lucide-react';
 import { StudioSettings } from '../types';
 import { getGeneralQuoteUrl } from '../services/whatsapp';
+import { trackEvent } from '../services/analytics';
 
 interface ContactSectionProps {
   settings: StudioSettings;
@@ -143,6 +144,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ settings, onRequ
               {/* WhatsApp card */}
               <a
                 href={whatsAppGeneralUrl}
+                onClick={() => trackEvent('whatsapp_click', { placement: 'contact_section' })}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="p-5 bg-[#FAF8F5] border border-[#25D366]/40 hover:border-[#25D366] transition-all group flex flex-col justify-between"
@@ -164,6 +166,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ settings, onRequ
               {/* Phone card */}
               <a
                 href={`tel:${settings.phone}`}
+                onClick={() => trackEvent('contact', { method: 'phone', placement: 'contact_section' })}
                 className="p-5 bg-[#FAF8F5] border border-[#E8DFC9] hover:border-[#141414] transition-all group flex flex-col justify-between"
               >
                 <div className="flex items-center justify-between mb-3">
@@ -181,6 +184,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ settings, onRequ
               {/* Email card */}
               <a
                 href={`mailto:${settings.email}`}
+                onClick={() => trackEvent('contact', { method: 'email', placement: 'contact_section' })}
                 className="p-5 bg-[#FAF8F5] border border-[#E8DFC9] hover:border-[#141414] transition-all group flex flex-col justify-between sm:col-span-2"
               >
                 <div className="flex items-center justify-between mb-2">
