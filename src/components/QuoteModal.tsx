@@ -134,7 +134,7 @@ export const QuoteModal: React.FC<QuoteModalProps> = ({
         </div>
 
         {/* Detailed Form */}
-        <form onSubmit={handleLaunchWhatsApp} className="space-y-4 text-left">
+        <form onSubmit={handleLaunchWhatsApp} className="space-y-4 text-left" aria-label="Custom quotation request">
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div>
               <label className="block text-xs uppercase tracking-wider font-semibold text-[#141414] mb-1">
@@ -142,6 +142,8 @@ export const QuoteModal: React.FC<QuoteModalProps> = ({
               </label>
               <input
                 type="text"
+                required
+                autoComplete="name"
                 value={clientName}
                 onChange={(e) => setClientName(e.target.value)}
                 placeholder="e.g. Jacinta & Maurice"
@@ -153,7 +155,9 @@ export const QuoteModal: React.FC<QuoteModalProps> = ({
                 Phone / WhatsApp (Optional)
               </label>
               <input
-                type="text"
+                type="tel"
+                inputMode="tel"
+                autoComplete="tel"
                 value={clientPhone}
                 onChange={(e) => setClientPhone(e.target.value)}
                 placeholder="e.g. +254 7..."
@@ -168,7 +172,7 @@ export const QuoteModal: React.FC<QuoteModalProps> = ({
                 Estimated Event Date
               </label>
               <input
-                type="text"
+                type="date"
                 value={eventDate}
                 onChange={(e) => setEventDate(e.target.value)}
                 placeholder="e.g. December 2026"
@@ -180,7 +184,9 @@ export const QuoteModal: React.FC<QuoteModalProps> = ({
                 Estimated Guest Count
               </label>
               <input
-                type="text"
+                type="number"
+                min="1"
+                inputMode="numeric"
                 value={guestCount}
                 onChange={(e) => setGuestCount(e.target.value)}
                 placeholder="e.g. 150 guests"
@@ -229,6 +235,8 @@ export const QuoteModal: React.FC<QuoteModalProps> = ({
               className="w-full bg-[#FAF8F5] border border-[#D9CEB8] p-3 text-xs text-[#141414] focus:outline-none focus:border-[#C5A869]"
             />
           </div>
+
+          <p className="text-[11px] leading-relaxed text-[#7A7265]">Your details will be added to a WhatsApp message for our team. Review it and tap Send in WhatsApp to submit your request. No payment is taken on this form.</p>
 
           <button
             type="submit"
