@@ -56,7 +56,7 @@ export const StorefrontHome: React.FC<StorefrontHomeProps> = ({ projects, catego
         <div className="store-hero-note"><span></span> Designed and crafted with care in Nairobi, Kenya</div>
       </div>
       <div className="store-hero-image store-hero-slideshow">
-        <img key={heroSlides[heroIndex].image} className="store-hero-slide-image" src={heroSlides[heroIndex].image} alt={heroSlides[heroIndex].label}/>
+        <img key={heroSlides[heroIndex].image} className="store-hero-slide-image" src={heroSlides[heroIndex].image} alt={heroSlides[heroIndex].label} fetchPriority={heroIndex === 0 ? "high" : "auto"} decoding="async"/>
         <div className="store-image-caption"><span>{heroSlides[heroIndex].label}</span><strong>{heroSlides[heroIndex].title}</strong></div>
         <div className="store-slide-controls">
           <button aria-label="Previous product" onClick={()=>setHeroIndex(index=>(index-1+heroSlides.length)%heroSlides.length)}>‹</button>
