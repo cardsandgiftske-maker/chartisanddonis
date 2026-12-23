@@ -55,7 +55,7 @@ export const StorefrontHome: React.FC<StorefrontHomeProps> = ({ projects, catego
   const removeFromBasket = (id: string) => setBasket(prev => { const next=prev.filter(x=>x.id!==id); localStorage.setItem('cd-enquiry-basket', JSON.stringify(next)); return next; });
   const sendBasket = () => { trackEvent('generate_lead', { method: 'whatsapp', form_name: 'enquiry_basket', item_count: basket.length }); const lines = basket.map(p=>`• ${p.title}${p.price ? ` — KSh ${p.price.toLocaleString()} ${p.priceUnit || ''}` : ' — quotation requested'}`); const msg = `Hello Chartis & Donis, I would like a quotation for these items:\n\n${lines.join('\n')}\n\nPlease advise on customisation, quantities and lead time.`; window.open(`https://wa.me/${formatWhatsAppNumber(settings.whatsAppNumber)}?text=${encodeURIComponent(msg)}`,'_blank','noopener,noreferrer'); };
   const publishedCategories = categories.filter(c => c.published).sort((a,b) => a.displayOrder-b.displayOrder);
-  const featured = projects.filter(p => p.published).slice(0, 8);
+  const featured = projects.filter(p => p.published);
   const filtered = useMemo(() => featured.filter(p => {
     const matchesText = `${p.title} ${p.description} ${p.tags.join(' ')}`.toLowerCase().includes(query.toLowerCase());
     return matchesText && (activeCategory === 'all' || p.categoryId === activeCategory);

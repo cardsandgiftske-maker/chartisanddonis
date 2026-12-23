@@ -33,7 +33,7 @@ export const initialCategories: Category[] = [
     name: 'Guest Books',
     slug: 'guest-books',
     description: 'Hardcover embossed linen, velvet, acrylic-topped, and foil-monogrammed memory guest books.',
-    coverImage: 'https://images.unsplash.com/photo-1532712938310-34cb3982ef74?q=80&w=1200&auto=format&fit=crop',
+    coverImage: 'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030151/WhatsApp_Image_2026-12-23_at_15.41.55_1_z57pwd.jpg',
     displayOrder: 4,
     published: true,
   },
@@ -51,7 +51,7 @@ export const initialCategories: Category[] = [
     name: 'Custom Keepsakes',
     slug: 'custom-keepsakes',
     description: 'Personalized wedding guest favors, acrylic keyholders, fridge magnets, branded packaging, and bridal gifts.',
-    coverImage: 'https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=1200&auto=format&fit=crop',
+    coverImage: 'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030146/WhatsApp_Image_2026-12-23_at_15.42.02_3_g2af7f.jpg',
     displayOrder: 6,
     published: true,
   },
@@ -368,7 +368,7 @@ export const initialProjects: Project[] = [
     slug: 'bespoke-velvet-and-foil-monogram-memory-guest-book',
     categoryId: 'cat-guestbooks',
     description: 'A luxurious heirloom keepsake book bound in plush ivory-champagne velvet with custom gold foil monogrammed names. Archival layflat pages ensure photo attachments and handwritten messages endure for generations.',
-    coverImage: 'https://images.unsplash.com/photo-1532712938310-34cb3982ef74?q=80&w=1200&auto=format&fit=crop',
+    coverImage: 'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030151/WhatsApp_Image_2026-12-23_at_15.41.55_1_z57pwd.jpg',
     images: [
       'https://images.unsplash.com/photo-1532712938310-34cb3982ef74?q=80&w=1200&auto=format&fit=crop',
       'https://images.unsplash.com/photo-1513151233558-d860c5398176?q=80&w=1200&auto=format&fit=crop',
@@ -390,7 +390,7 @@ export const initialProjects: Project[] = [
     slug: 'personalized-acrylic-gold-keyholders-and-guest-favors',
     categoryId: 'cat-keepsakes',
     description: 'Laser-cut crystal and gold mirrored keyholders individually engraved with wedding guest names, serving both as custom place settings and treasured take-home wedding favors.',
-    coverImage: 'https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=1200&auto=format&fit=crop',
+    coverImage: 'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030146/WhatsApp_Image_2026-12-23_at_15.42.02_3_g2af7f.jpg',
     images: [
       'https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=1200&auto=format&fit=crop',
       'https://images.unsplash.com/photo-1549465220-1a8b9238cd48?q=80&w=1200&auto=format&fit=crop',
@@ -427,7 +427,271 @@ export const initialProjects: Project[] = [
     theme: 'Modern Digital Elegance',
     createdAt: '2026-03-05T14:00:00Z',
     updatedAt: '2026-03-05T14:00:00Z',
-  }
+  },
+
+  {
+  'id': 'proj-cloudinary-01',
+  'title': 'Printed Wedding Invitation Suites',
+  'slug': 'printed-wedding-invitation-suites',
+  'categoryId': 'cat-invitations',
+  'description': 'Layered printed wedding invitation designs photographed in coordinated colourways and finishes. The images show card suites with envelopes, wraps, ribbons and decorative seals.',
+  'coverImage': 'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030174/WhatsApp_Image_2026-12-23_at_15.41.38_1_vldzjy.jpg',
+  'images': [
+    'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030174/WhatsApp_Image_2026-12-23_at_15.41.38_1_vldzjy.jpg',
+    'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030174/WhatsApp_Image_2026-12-23_at_15.41.37_2_jq84y3.jpg',
+    'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030170/WhatsApp_Image_2026-12-23_at_15.41.44_1_yygxko.jpg',
+    'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030168/WhatsApp_Image_2026-12-23_at_15.41.45_b3wt6p.jpg',
+    'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030167/WhatsApp_Image_2026-12-23_at_15.41.45_2_zclocw.jpg',
+    'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030162/WhatsApp_Image_2026-12-23_at_15.41.48_1_ue1xwi.jpg',
+    'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030161/WhatsApp_Image_2026-12-23_at_15.41.50_2_x4ewrb.jpg',
+    'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030160/WhatsApp_Image_2026-12-23_at_15.41.49_2_ga9mrc.jpg',
+    'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030160/WhatsApp_Image_2026-12-23_at_15.41.49_f1qs8e.jpg',
+    'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030159/WhatsApp_Image_2026-12-23_at_15.41.50_uolfms.jpg',
+    'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030159/WhatsApp_Image_2026-12-23_at_15.41.50_1_wuiztz.jpg',
+    'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030159/WhatsApp_Image_2026-12-23_at_15.41.53_gywkg1.jpg',
+    'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030158/WhatsApp_Image_2026-12-23_at_15.41.51_1_ivrh9y.jpg',
+    'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030158/WhatsApp_Image_2026-12-23_at_15.41.50_3_n0lbms.jpg',
+    'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030158/WhatsApp_Image_2026-12-23_at_15.41.51_gsoqtv.jpg',
+    'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030158/WhatsApp_Image_2026-12-23_at_15.41.53_1_ry6e9q.jpg',
+    'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030157/WhatsApp_Image_2026-12-23_at_15.41.51_2_d9oc5e.jpg',
+    'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030157/WhatsApp_Image_2026-12-23_at_15.41.52_dveoew.jpg',
+    'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030157/WhatsApp_Image_2026-12-23_at_15.41.52_1_oecc2d.jpg',
+    'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030156/WhatsApp_Image_2026-12-23_at_15.41.53_2_pws7iq.jpg',
+    'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030156/WhatsApp_Image_2026-12-23_at_15.41.52_2_z3rh0o.jpg',
+    'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030155/WhatsApp_Image_2026-12-23_at_15.41.54_hjn9cs.jpg',
+    'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030152/WhatsApp_Image_2026-12-23_at_15.41.54_1_leliz0.jpg',
+    'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030150/WhatsApp_Image_2026-12-23_at_15.41.57_1_ogpwge.jpg',
+    'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030149/WhatsApp_Image_2026-12-23_at_15.41.57_2_j1cmce.jpg',
+    'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030148/WhatsApp_Image_2026-12-23_at_15.41.58_ttnv7h.jpg',
+    'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030148/WhatsApp_Image_2026-12-23_at_15.41.59_aryd1l.jpg',
+    'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030148/WhatsApp_Image_2026-12-23_at_15.42.00_1_mus7b8.jpg',
+    'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030148/WhatsApp_Image_2026-12-23_at_15.41.58_1_fhvrau.jpg',
+    'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030148/WhatsApp_Image_2026-12-23_at_15.41.58_2_w1fhwh.jpg',
+    'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030146/WhatsApp_Image_2026-12-23_at_15.41.59_1_xik0zd.jpg',
+    'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030146/WhatsApp_Image_2026-12-23_at_15.42.00_hqklfg.jpg',
+    'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030143/WhatsApp_Image_2026-12-23_at_15.42.03_2_fqoncv.jpg',
+    'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030143/WhatsApp_Image_2026-12-23_at_15.42.02_2_qjnhec.jpg',
+    'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030143/WhatsApp_Image_2026-12-23_at_15.42.01_2_gmjdky.jpg',
+    'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030143/WhatsApp_Image_2026-12-23_at_15.42.03_gnusio.jpg',
+    'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030143/WhatsApp_Image_2026-12-23_at_15.42.02_ck6qym.jpg',
+    'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030142/WhatsApp_Image_2026-12-23_at_15.42.02_1_pwkofc.jpg',
+    'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030142/WhatsApp_Image_2026-12-23_at_15.42.03_1_tzzpqf.jpg'
+  ,
+    'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030171/WhatsApp_Image_2026-12-23_at_15.41.44_2_xrueq8.jpg'],
+  'materials': 'Not specified; please enquire for available materials and finishes.',
+  'finishing': 'Customisation and finishing options can be confirmed when requesting a quotation.',
+  'colors': [],
+  'tags': [
+    'invitations',
+    'wedding',
+    'custom-made'
+  ],
+  'featured': false,
+  'published': true,
+  'customizationOptions': 'Names, wording, colours, quantities and finishing can be discussed when requesting a quotation.',
+  'theme': 'Cloudinary portfolio collection',
+  'createdAt': '2026-12-23T13:00:00Z',
+  'updatedAt': '2026-12-23T13:00:00Z'
+},
+  {
+  'id': 'proj-cloudinary-02',
+  'title': 'Personalised Wedding Presentation Boxes',
+  'slug': 'personalised-wedding-presentation-boxes',
+  'categoryId': 'cat-boxes',
+  'description': 'Personalised presentation and keepsake boxes with printed or raised lettering. The photographs show multiple box styles and finishes; exact internal construction is not specified.',
+  'coverImage': 'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030175/WhatsApp_Image_2026-12-23_at_15.41.37_ra2mil.jpg',
+  'images': [
+    'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030175/WhatsApp_Image_2026-12-23_at_15.41.37_ra2mil.jpg',
+    'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030172/WhatsApp_Image_2026-12-23_at_15.41.42_1_jskxcj.jpg',
+    'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030172/WhatsApp_Image_2026-12-23_at_15.41.43_cfamzw.jpg',
+    'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030171/WhatsApp_Image_2026-12-23_at_15.41.44_ouhiui.jpg',
+    'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030168/WhatsApp_Image_2026-12-23_at_15.41.45_1_f41moh.jpg',
+    'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030166/WhatsApp_Image_2026-12-23_at_15.41.46_2_rnim8g.jpg',
+    'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030162/WhatsApp_Image_2026-12-23_at_15.41.47_2_jashmi.jpg',
+    'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030160/WhatsApp_Image_2026-12-23_at_15.41.49_1_effu8r.jpg',
+    'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030145/WhatsApp_Image_2026-12-23_at_15.42.00_3_dfpzkc.jpg'
+  ],
+  'materials': 'Not specified; please enquire for available materials and finishes.',
+  'finishing': 'Customisation and finishing options can be confirmed when requesting a quotation.',
+  'colors': [],
+  'tags': [
+    'boxes',
+    'wedding',
+    'custom-made'
+  ],
+  'featured': false,
+  'published': true,
+  'customizationOptions': 'Names, wording, colours, quantities and finishing can be discussed when requesting a quotation.',
+  'theme': 'Cloudinary portfolio collection',
+  'createdAt': '2026-12-23T13:00:00Z',
+  'updatedAt': '2026-12-23T13:00:00Z'
+},
+  {
+  'id': 'proj-cloudinary-03',
+  'title': 'Wedding Card Boxes',
+  'slug': 'wedding-card-boxes',
+  'categoryId': 'cat-boxes',
+  'description': 'A blue personalised wedding card box with a visible card slot and coordinated lettering.',
+  'coverImage': 'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030145/WhatsApp_Image_2026-12-23_at_15.42.00_2_rexegk.jpg',
+  'images': [
+    'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030145/WhatsApp_Image_2026-12-23_at_15.42.00_2_rexegk.jpg'
+  ],
+  'materials': 'Not specified; please enquire for available materials and finishes.',
+  'finishing': 'Customisation and finishing options can be confirmed when requesting a quotation.',
+  'colors': [],
+  'tags': [
+    'boxes',
+    'wedding',
+    'custom-made'
+  ],
+  'featured': false,
+  'published': true,
+  'customizationOptions': 'Names, wording, colours, quantities and finishing can be discussed when requesting a quotation.',
+  'theme': 'Cloudinary portfolio collection',
+  'createdAt': '2026-12-23T13:00:00Z',
+  'updatedAt': '2026-12-23T13:00:00Z'
+},
+  {
+  'id': 'proj-cloudinary-04',
+  'title': 'Decorative Wedding Gift Boxes',
+  'slug': 'decorative-wedding-gift-boxes',
+  'categoryId': 'cat-boxes',
+  'description': 'Decorative gift and presentation boxes shown with floral styling and personalised details.',
+  'coverImage': 'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030175/WhatsApp_Image_2026-12-23_at_15.41.38_ztozrc.jpg',
+  'images': [
+    'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030175/WhatsApp_Image_2026-12-23_at_15.41.38_ztozrc.jpg',
+    'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030166/WhatsApp_Image_2026-12-23_at_15.41.47_ftsiaj.jpg',
+    'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030146/WhatsApp_Image_2026-12-23_at_15.41.59_2_footb6.jpg'
+  ],
+  'materials': 'Not specified; please enquire for available materials and finishes.',
+  'finishing': 'Customisation and finishing options can be confirmed when requesting a quotation.',
+  'colors': [],
+  'tags': [
+    'boxes',
+    'wedding',
+    'custom-made'
+  ],
+  'featured': false,
+  'published': true,
+  'customizationOptions': 'Names, wording, colours, quantities and finishing can be discussed when requesting a quotation.',
+  'theme': 'Cloudinary portfolio collection',
+  'createdAt': '2026-12-23T13:00:00Z',
+  'updatedAt': '2026-12-23T13:00:00Z'
+},
+  {
+  'id': 'proj-cloudinary-05',
+  'title': 'Wedding Welcome & Display Signs',
+  'slug': 'wedding-welcome-display-signs',
+  'categoryId': 'cat-signage',
+  'description': 'Wedding display and welcome signage, including framed and round sign formats photographed on easels or styled at event venues.',
+  'coverImage': 'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030172/WhatsApp_Image_2026-12-23_at_15.41.43_1_rvjtru.jpg',
+  'images': [
+    'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030172/WhatsApp_Image_2026-12-23_at_15.41.43_1_rvjtru.jpg',
+    'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030167/WhatsApp_Image_2026-12-23_at_15.41.46_rhj4kc.jpg',
+    'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030166/WhatsApp_Image_2026-12-23_at_15.41.46_1_mz3yxh.jpg',
+    'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030164/WhatsApp_Image_2026-12-23_at_15.41.47_1_xmdo3i.jpg',
+    'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030152/WhatsApp_Image_2026-12-23_at_15.41.55_2_iqpkbc.jpg',
+    'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030151/WhatsApp_Image_2026-12-23_at_15.41.57_tfweik.jpg',
+    'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030146/WhatsApp_Image_2026-12-23_at_15.42.01_1_o05hua.jpg',
+    'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030144/WhatsApp_Image_2026-12-23_at_15.41.36_vvhont.jpg'
+  ],
+  'materials': 'Not specified; please enquire for available materials and finishes.',
+  'finishing': 'Customisation and finishing options can be confirmed when requesting a quotation.',
+  'colors': [],
+  'tags': [
+    'signage',
+    'wedding',
+    'custom-made'
+  ],
+  'featured': false,
+  'published': true,
+  'customizationOptions': 'Names, wording, colours, quantities and finishing can be discussed when requesting a quotation.',
+  'theme': 'Cloudinary portfolio collection',
+  'createdAt': '2026-12-23T13:00:00Z',
+  'updatedAt': '2026-12-23T13:00:00Z'
+},
+  {
+  'id': 'proj-cloudinary-06',
+  'title': 'Wedding Table & Ceremony Stationery',
+  'slug': 'wedding-table-ceremony-stationery',
+  'categoryId': 'cat-stationery',
+  'description': 'Printed event stationery and display cards for wedding tables and ceremony details. Individual wording and exact stationery type vary by design.',
+  'coverImage': 'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030176/WhatsApp_Image_2026-12-23_at_15.41.36_1_gv1qpb.jpg',
+  'images': [
+    'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030176/WhatsApp_Image_2026-12-23_at_15.41.36_1_gv1qpb.jpg',
+    'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030175/WhatsApp_Image_2026-12-23_at_15.41.42_cjs4xh.jpg',
+    'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030175/WhatsApp_Image_2026-12-23_at_15.41.37_1_ihzfxy.jpg',
+    'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030161/WhatsApp_Image_2026-12-23_at_15.41.48_2_vtj7xn.jpg',
+    'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030163/WhatsApp_Image_2026-12-23_at_15.41.48_kjutbe.jpg'
+  ],
+  'materials': 'Not specified; please enquire for available materials and finishes.',
+  'finishing': 'Customisation and finishing options can be confirmed when requesting a quotation.',
+  'colors': [],
+  'tags': [
+    'stationery',
+    'wedding',
+    'custom-made'
+  ],
+  'featured': false,
+  'published': true,
+  'customizationOptions': 'Names, wording, colours, quantities and finishing can be discussed when requesting a quotation.',
+  'theme': 'Cloudinary portfolio collection',
+  'createdAt': '2026-12-23T13:00:00Z',
+  'updatedAt': '2026-12-23T13:00:00Z'
+},
+  {
+  'id': 'proj-cloudinary-07',
+  'title': 'Wedding Guest Books & Memory Albums',
+  'slug': 'wedding-guest-books-memory-albums',
+  'categoryId': 'cat-guestbooks',
+  'description': 'Personalised hardcover memory books and album-style keepsakes shown in several colours and presentation styles.',
+  'coverImage': 'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030151/WhatsApp_Image_2026-12-23_at_15.41.55_1_z57pwd.jpg',
+  'images': [
+    'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030151/WhatsApp_Image_2026-12-23_at_15.41.55_1_z57pwd.jpg',
+    'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030151/WhatsApp_Image_2026-12-23_at_15.41.54_2_dwjwx1.jpg',
+    'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030150/WhatsApp_Image_2026-12-23_at_15.41.55_dfanrc.jpg'
+  ],
+  'materials': 'Not specified; please enquire for available materials and finishes.',
+  'finishing': 'Customisation and finishing options can be confirmed when requesting a quotation.',
+  'colors': [],
+  'tags': [
+    'guestbooks',
+    'wedding',
+    'custom-made'
+  ],
+  'featured': false,
+  'published': true,
+  'customizationOptions': 'Names, wording, colours, quantities and finishing can be discussed when requesting a quotation.',
+  'theme': 'Cloudinary portfolio collection',
+  'createdAt': '2026-12-23T13:00:00Z',
+  'updatedAt': '2026-12-23T13:00:00Z'
+},
+  {
+  'id': 'proj-cloudinary-08',
+  'title': 'Wedding Keepsake & Favour Details',
+  'slug': 'wedding-keepsake-favour-details',
+  'categoryId': 'cat-keepsakes',
+  'description': 'Personalised small-format wedding keepsake and favour presentation details. Exact item specifications are not stated where they are not visible.',
+  'coverImage': 'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030146/WhatsApp_Image_2026-12-23_at_15.42.02_3_g2af7f.jpg',
+  'images': [
+    'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030146/WhatsApp_Image_2026-12-23_at_15.42.02_3_g2af7f.jpg',
+    'https://res.cloudinary.com/b6onpcyk/image/upload/v1798030145/WhatsApp_Image_2026-12-23_at_15.42.01_z1krbd.jpg'
+  ],
+  'materials': 'Not specified; please enquire for available materials and finishes.',
+  'finishing': 'Customisation and finishing options can be confirmed when requesting a quotation.',
+  'colors': [],
+  'tags': [
+    'keepsakes',
+    'wedding',
+    'custom-made'
+  ],
+  'featured': false,
+  'published': true,
+  'customizationOptions': 'Names, wording, colours, quantities and finishing can be discussed when requesting a quotation.',
+  'theme': 'Cloudinary portfolio collection',
+  'createdAt': '2026-12-23T13:00:00Z',
+  'updatedAt': '2026-12-23T13:00:00Z'
+}
 ];
 
 export const initialSettings: StudioSettings = {
