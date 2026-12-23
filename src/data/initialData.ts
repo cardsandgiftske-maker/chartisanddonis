@@ -434,8 +434,8 @@ export const initialSettings: StudioSettings = {
   businessName: 'Chartis & Donis',
   tagline: 'Custom Wedding Stationery & Event Details',
   shortBio: 'At Chartis & Donis, we create thoughtfully designed stationery, invitations, keepsakes and event details that make celebrations feel personal and memorable.',
-  whatsAppNumber: '254700000000', // Configurable Kenyan format: +254...
-  phone: '+254 700 000 000',
+  whatsAppNumber: '254742894912', // Configurable Kenyan format: +254...
+  phone: '+254 742 894 912',
   email: 'cardsandgiftske@gmail.com',
   address: 'Hazina Trade Centre, Monrovia Street, Near Jeevanjee',
   city: 'Nairobi',
