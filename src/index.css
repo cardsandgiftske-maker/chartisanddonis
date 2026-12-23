@@ -272,3 +272,19 @@ header.sticky > div:nth-child(2) > div:last-child button:last-child:hover { back
   .store-hero-slide-image { animation:none; }
   .store-product-card,.store-category-card { transition:none; }
 }
+
+/* Phase 5 — launch accessibility and reduced-motion defaults */
+:focus-visible {
+  outline: 2px solid #7b3445;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html:focus-within { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
