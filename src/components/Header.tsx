@@ -30,6 +30,7 @@ export const Header: React.FC<HeaderProps> = ({
   const navItems: { label: string; view: ActiveView }[] = [
     { label: 'Home', view: 'home' },
     { label: 'Shop', view: 'work' },
+    { label: 'Wedding Minisites', view: 'showroom' },
     { label: 'Wedding Collection', view: 'collection' },
     { label: 'Categories', view: 'categories' },
     { label: 'About', view: 'about' },

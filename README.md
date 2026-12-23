@@ -12,6 +12,9 @@ This React + Vite project has been refreshed with a commerce-inspired storefront
 - Responsive layouts for desktop and mobile.
 - Existing portfolio, categories, admin dashboard, quotation flow, about and contact sections are retained.
 
+## Wedding Minisite Showroom
+The main website includes a dedicated Wedding Minisites view with nine live client examples, thumbnail previews, embedded demo modals, direct links to each live site, an overview of RSVP / QR / photo-sharing capabilities, FAQs and a direct quote request path. The homepage, primary navigation and footer all link to the showroom.
+
 ## Signature Wedding Collection
 The dedicated `/#collection` view contains 24 design concepts across Classic, Luxe, Botanical and Contemporary collections. Review material descriptions and price guidance before publishing or accepting orders. Existing published starting prices are retained; unpriced custom items remain enquiry-led.
 

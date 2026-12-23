@@ -23,6 +23,7 @@ import { AdminLoginModal } from './components/admin/AdminLoginModal';
 import { AdminDashboard } from './components/admin/AdminDashboard';
 import { SignatureCollection } from './components/SignatureCollection';
 import { StorefrontHome } from './components/StorefrontHome';
+import { WeddingMinisiteShowroom } from './components/WeddingMinisiteShowroom';
 
 export default function App() {
   // Reactive storage states
@@ -67,6 +68,7 @@ export default function App() {
       else if (hash === 'collection' || hash === 'signature-collection') setActiveView('collection');
       else if (hash === 'about') setActiveView('about');
       else if (hash === 'contact') setActiveView('contact');
+      else if (hash === 'showroom') setActiveView('showroom');
       else if (hash === 'admin') setActiveView('admin');
       else if (hash === 'home' || hash === '') setActiveView('home');
     };
@@ -189,9 +191,24 @@ export default function App() {
               onOpenCollection={() => handleViewChange('collection')}
               onRequestQuote={() => handleOpenQuoteModal()}
             />
+            <section className="border-y border-[#E8DFC9] bg-[#F3EEE6]">
+              <div className="mx-auto grid max-w-7xl items-center gap-6 px-6 py-12 md:grid-cols-[1fr_auto] md:px-8">
+                <div>
+                  <span className="text-[10px] font-semibold uppercase tracking-[0.22em] text-[#92713E]">Digital wedding experiences</span>
+                  <h2 className="mt-3 font-serif text-3xl font-normal text-[#332728] sm:text-4xl">Your wedding, beautifully brought online.</h2>
+                  <p className="mt-3 max-w-2xl text-sm leading-7 text-[#766D66]">Explore real wedding minisites created by Chartis &amp; Donis, with guest details, online RSVP, photo memories and optional QR guest experiences.</p>
+                </div>
+                <button onClick={() => handleViewChange('showroom')} className="inline-flex items-center justify-center border border-[#302426] bg-[#302426] px-6 py-3 text-xs font-semibold uppercase tracking-[0.12em] text-white transition hover:bg-[#6B2638]">Explore the minisite showroom ↗</button>
+              </div>
+            </section>
             <AboutSection settings={settings} onRequestQuote={() => handleOpenQuoteModal()} />
             <ContactSection settings={settings} onRequestQuote={() => handleOpenQuoteModal()} />
           </>
+        )}
+
+        {/* WEDDING MINISITE SHOWROOM */}
+        {activeView === 'showroom' && (
+          <WeddingMinisiteShowroom onRequestQuote={() => handleOpenQuoteModal('Wedding Minisite')} />
         )}
 
         {/* WORK / OUR WORK PORTFOLIO GALLERY */}

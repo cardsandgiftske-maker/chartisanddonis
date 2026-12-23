@@ -61,4 +61,4 @@ export interface QuoteRequest {
   notes?: string;
 }
 
-export type ActiveView = 'home' | 'work' | 'collection' | 'categories' | 'about' | 'contact' | 'admin';
+export type ActiveView = 'home' | 'work' | 'collection' | 'categories' | 'about' | 'contact' | 'showroom' | 'admin';

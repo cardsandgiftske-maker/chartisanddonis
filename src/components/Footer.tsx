@@ -77,6 +77,17 @@ export const Footer: React.FC<FooterProps> = ({
               <li>
                 <button
                   onClick={() => {
+                    setActiveView('showroom');
+                    scrollToTop();
+                  }}
+                  className="hover:text-[#FAF8F5] transition-colors"
+                >
+                  Wedding Minisites
+                </button>
+              </li>
+              <li>
+                <button
+                  onClick={() => {
                     setActiveView('collection');
                     scrollToTop();
                   }}
