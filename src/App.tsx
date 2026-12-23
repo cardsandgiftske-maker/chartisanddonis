@@ -168,7 +168,7 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-[#FAF8F5] text-[#141414] flex flex-col selection:bg-[#E8DFC9] selection:text-[#141414]">
-      {!isMinisiteCampaignPath && (
+      {!isMinisiteCampaignPath && (<>
       {/* Editorial Navigation Header */}
       <Header
         activeView={activeView}
@@ -180,7 +180,7 @@ export default function App() {
         onOpenAdmin={handleOpenAdmin}
         isAdmin={isAdmin}
       />
-      )}
+      </>)}
 
       {/* Main Content Area */}
       <main className="flex-1">
@@ -273,7 +273,7 @@ export default function App() {
         </>}
       </main>
 
-      {!isMinisiteCampaignPath && (
+      {!isMinisiteCampaignPath && (<>
       {/* Luxury Footer */}
       <Footer
         categories={categories}
@@ -284,7 +284,7 @@ export default function App() {
         onOpenAdmin={handleOpenAdmin}
         isAdmin={isAdmin}
       />
-      )}
+      </>)}
 
       {/* Floating WhatsApp Action Button */}
       <FloatingWhatsApp settings={settings} />
