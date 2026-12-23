@@ -19,6 +19,20 @@ const heroSlides = [
   { image: '/assets/portfolio/bride-groom-floral-signage.jpg', title: 'Details that bring it together', label: 'EVENT SIGNAGE' },
   { image: '/assets/portfolio/olive-green-pampas-invitation-suite.jpg', title: 'A touch of natural elegance', label: 'BOTANICAL INVITATION' },
   { image: '/assets/portfolio/minimal-gold-table-number-1.jpg', title: 'The finishing touches', label: 'TABLE NUMBER' },
+  { image: '/assets/instagram/gold-blue-invitation.webp', title: 'An invitation with presence', label: 'BESPOKE INVITATION SUITE' },
+  { image: '/assets/instagram/acrylic-card-box.webp', title: 'A keepsake worth keeping', label: 'PERSONALISED ACRYLIC BOX' },
+];
+
+const instagramHighlights = [
+  { image: '/assets/instagram/minisite-promo.webp', alt: 'Chartis and Donis wedding minisite promotion', category: 'WEDDING MINISITES', title: 'A wedding experience beyond the invite', href: 'https://showroom.chartisanddonis.co.ke/' },
+  { image: '/assets/instagram/ring-holder.webp', alt: 'Personalised wedding ring holder keepsake', category: 'PERSONALISED KEEPSAKES', title: 'A little detail for the rings', href: 'https://www.instagram.com/p/DhFI42ZxhN6/' },
+  { image: '/assets/instagram/gold-blue-invitation.webp', alt: 'Blue and gold bespoke wedding invitation suite', category: 'INVITATION SUITES', title: 'An invitation with presence', href: 'https://www.instagram.com/p/DgmeBIqKgkW/' },
+  { image: '/assets/instagram/bride-groom-signage.webp', alt: 'Matching bride and groom wedding signs', category: 'WEDDING SIGNAGE', title: 'Details that guide the day', href: 'https://www.instagram.com/p/DghDUtWKElQ/' },
+  { image: '/assets/instagram/nikkah-stationery.webp', alt: 'Nikkah ceremony stationery and certificate design', category: 'CEREMONY STATIONERY', title: 'A keepsake for a meaningful ceremony', href: 'https://www.instagram.com/p/DgZcsDLRonK/' },
+  { image: '/assets/instagram/wedding-gift-boxes.webp', alt: 'Wedding gift box designs by Chartis and Donis', category: 'GIFT BOXES', title: 'Personalised gift presentation', href: 'https://www.instagram.com/p/DgX9vmUx663/' },
+  { image: '/assets/instagram/acrylic-card-box.webp', alt: 'White personalised acrylic wedding card box', category: 'ACRYLIC KEEPSAKES', title: 'A keepsake worth keeping', href: 'https://www.instagram.com/p/DgMacpCxUGX/' },
+  { image: '/assets/instagram/brown-invitation.webp', alt: 'Layered brown and gold wedding invitation suite', category: 'WEDDING INVITATIONS', title: 'A layered invitation suite', href: 'https://www.instagram.com/p/DgK5ui2xEGI/' },
+  { image: '/assets/instagram/passport-invitation.webp', alt: 'Black and gold passport-style wedding invitation', category: 'PASSPORT INVITATIONS', title: 'An invitation with a twist', href: 'https://www.instagram.com/p/Df61fUsR9UJ/' },
 ];
 
 export const StorefrontHome: React.FC<StorefrontHomeProps> = ({ projects, categories, settings, onSelectCategory, onSelectProject, onOpenCollection, onRequestQuote }) => {
@@ -80,6 +94,28 @@ export const StorefrontHome: React.FC<StorefrontHomeProps> = ({ projects, catego
       <div className="store-filter-row"><button className={activeCategory==='all'?'active':''} onClick={()=>setActiveCategory('all')}>All creations</button>{publishedCategories.slice(0,5).map(c=><button key={c.id} className={activeCategory===c.id?'active':''} onClick={()=>setActiveCategory(c.id)}>{c.name}</button>)}</div>
       <div className="store-product-grid">{filtered.slice(0,8).map((p,i)=>{const cat=categories.find(c=>c.id===p.categoryId);return <article className="store-product-card" key={p.id}><button className="store-product-image" onClick={()=>onSelectProject(p)}><img src={p.coverImage||p.images[0]} alt={p.title} loading="lazy" decoding="async"/><span className="store-product-tag">{i===0?'FEATURED':'MADE TO ORDER'}</span><span className="store-product-quick"><ArrowUpRight size={17}/></span></button><div className="store-product-info"><span>{cat?.name||'Custom creation'}</span><h3>{p.title}</h3><div className="store-product-bottom"><strong>{p.price ? `KSh ${p.price.toLocaleString()} ${p.priceUnit || ''}` : 'Price on request'}</strong><a href={whatsapp(p)} onClick={() => trackEvent('whatsapp_click', { placement: 'product_card', item_name: p.title })} target="_blank" rel="noreferrer"><MessageCircle size={15}/> Enquire</a></div><div className="store-card-actions"><button onClick={()=>addToBasket(p)}>Add to enquiry basket</button><button aria-label="Save favourite" onClick={()=>toggleFavourite(p.id)} className={favourites.includes(p.id)?'saved':''}><Heart size={15} fill={favourites.includes(p.id)?'currentColor':'none'}/>{favourites.includes(p.id)?'Saved':'Save'}</button></div></div></article>})}{filtered.length===0&&<div className="store-empty">No matching creations found. Try another search or browse all categories.</div>}</div>
       <div className="store-centre-action"><button onClick={onOpenCollection} className="store-btn store-btn-dark">Browse all signature designs <ArrowRight size={16}/></button></div>
+    </section>
+    <section className="store-section bg-[#F5F2EB] border-y border-[#E8DFC9]/70">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="store-section-heading mb-8">
+          <div><span className="store-kicker">FRESH FROM THE STUDIO</span><h2>Real work. Beautiful details.</h2><p>A closer look at recent invitations, keepsakes and wedding-day details created by Chartis &amp; Donis.</p></div>
+          <a className="store-text-link" href="https://www.instagram.com/chartisanddoniske/" target="_blank" rel="noopener noreferrer">Follow our Instagram <ArrowUpRight size={15}/></a>
+        </div>
+        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 sm:gap-6">
+          {instagramHighlights.map((item) => (
+            <a key={item.image} href={item.href} target="_blank" rel="noopener noreferrer" className="group block bg-[#FAF8F5] border border-[#E8DFC9] overflow-hidden transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
+              <div className="relative aspect-[4/5] overflow-hidden bg-[#EAE6DD]">
+                <img src={item.image} alt={item.alt} loading="lazy" decoding="async" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"/>
+                <div className="absolute inset-x-0 bottom-0 p-3 sm:p-4 bg-gradient-to-t from-black/80 via-black/25 to-transparent text-white">
+                  <span className="block text-[9px] sm:text-[10px] uppercase tracking-[0.18em] text-white/80 mb-1">{item.category}</span>
+                  <h3 className="font-serif text-sm sm:text-base leading-snug">{item.title}</h3>
+                </div>
+              </div>
+            </a>
+          ))}
+        </div>
+        <div className="store-centre-action"><a href="https://www.instagram.com/chartisanddoniske/" target="_blank" rel="noopener noreferrer" className="store-btn store-btn-outline">See more studio work <ArrowUpRight size={16}/></a></div>
+      </div>
     </section>
     <section className="store-service-strip"><div><Heart size={20}/><strong>Made personal</strong><span>Your names, colours and story.</span></div><div><Sparkles size={20}/><strong>Thoughtful finishing</strong><span>Paper, acrylic, foil and more.</span></div><div><MessageCircle size={20}/><strong>Personal assistance</strong><span>We help you choose the details.</span></div></section>
     <section className="store-bottom-cta"><span className="store-kicker">LET’S CREATE SOMETHING MEANINGFUL</span><h2>Have an idea in mind?</h2><p>Tell us about your celebration and we’ll help bring it to life.</p><button onClick={onRequestQuote} className="store-btn store-btn-dark">Start your enquiry <ChevronRight size={16}/></button></section>
