@@ -3,6 +3,7 @@ import { X, MessageCircle, Sparkles, CheckCircle2 } from 'lucide-react';
 import confetti from 'canvas-confetti';
 import { Category, QuoteRequest, StudioSettings } from '../types';
 import { getGeneralQuoteUrl, getStructuredQuoteUrl } from '../services/whatsapp';
+import { trackEvent } from '../services/analytics';
 
 interface QuoteModalProps {
   isOpen: boolean;
@@ -47,6 +48,7 @@ export const QuoteModal: React.FC<QuoteModalProps> = ({
       notes,
     };
 
+    trackEvent('generate_lead', { method: 'whatsapp', form_name: 'custom_quotation', selected_category_count: selectedCategories.length, has_event_date: Boolean(eventDate), has_guest_count: Boolean(guestCount) });
     const url = getStructuredQuoteUrl(settings.whatsAppNumber, request);
 
     // Trigger celebratory confetti
@@ -66,6 +68,7 @@ export const QuoteModal: React.FC<QuoteModalProps> = ({
   };
 
   const handleQuickWhatsApp = () => {
+    trackEvent('whatsapp_click', { placement: 'quotation_quick_chat', has_project_context: Boolean(prefilledProjectTitle) });
     const url = getGeneralQuoteUrl(settings.whatsAppNumber, prefilledProjectTitle);
     window.open(url, '_blank', 'noopener,noreferrer');
     onClose();

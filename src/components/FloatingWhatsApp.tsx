@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { MessageCircle, X } from 'lucide-react';
 import { StudioSettings } from '../types';
 import { getGeneralQuoteUrl } from '../services/whatsapp';
+import { trackEvent } from '../services/analytics';
 
 interface FloatingWhatsAppProps {
   settings: StudioSettings;
@@ -35,6 +36,7 @@ export const FloatingWhatsApp: React.FC<FloatingWhatsAppProps> = ({ settings }) 
       {/* Floating Button */}
       <a
         href={whatsAppUrl}
+        onClick={() => trackEvent('whatsapp_click', { placement: 'floating_button' })}
         target="_blank"
         rel="noopener noreferrer"
         className="w-14 h-14 bg-[#25D366] hover:bg-[#20ba59] text-white rounded-full flex items-center justify-center shadow-2xl transition-all duration-300 hover:scale-110 active:scale-95 group relative"
